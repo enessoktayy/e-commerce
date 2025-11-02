@@ -1,0 +1,132 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  
+  font-family: "Montserrat";
+  display: flex;
+  justify-content: center;
+  color: #212121;
+}
+
+.container{
+  background-color: #FFC9BA;
+  width: 1110px;
+}
+
+h4{
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 600;
+  margin: 40px;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px 0px;
+}
+
+.search{
+  display: flex;
+  align-items: center;
+  gap: 219px;
+  border-bottom: solid 1px #212121 ;
+  padding: 12px 16px;
+}
+
+.user-action img{
+  margin-right: 32px;
+
+}
+
+.user-action img:last-child{
+  margin-right: 0px;
+}
+
+.motto{
+  display: flex;
+  justify-content: center;
+  padding: 120px 0px;
+}
+
+.motto .text{
+ margin-right: 24px;
+}
+
+.motto h1{
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.4px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.motto p{
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 400;
+  margin-bottom: 32px; 
+}
+
+.motto .seat{
+  margin-top: 41px;
+}
+
+.detail a{
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 32px;
+  color: #212121;
+  gap: 4px;
+}
+
+.company-icons{
+  padding: 56px 0px;
+  background-color: #fff ;
+}
+
+.company-icons .icons{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.company-icons p{
+  font-size: 14px;
+  line-height: 24px;
+  color: #807E7E;
+  font-weight: 300;
+  margin-bottom: 24px;
+}
+
+.first-products{
+  display: flex;
+  justify-content: center;
+  padding: 64px 0px;
+  background-color: #fff;
+}
+
+
+
+.green-seat{
+  background-color:#E6F0FF ;
+  margin-right: 24px;
+}
+
+.desk-lamp{
+  background-color: #FAFAFB;
+}
+
+.three-products{
+  display: flex;
+  justify-content: space-between;
+}
