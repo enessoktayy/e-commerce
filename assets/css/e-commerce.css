@@ -14,7 +14,7 @@ body{
 
 .container{
   background-color: #FFC9BA;
-  width: 1110px;
+  width: 1440px;
 }
 
 h4{
@@ -29,6 +29,7 @@ header{
   justify-content: space-between;
   align-items: center;
   margin: 24px 0px;
+  width: 1110px;
 }
 
 .search{
